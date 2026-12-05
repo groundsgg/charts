@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.11.0](https://github.com/groundsgg/charts/compare/grounds-service-v0.10.0...grounds-service-v0.11.0) (2026-12-05)
+
+
+### Features
+
+* **grounds-service:** support explicit deployment strategy ([#213](https://github.com/groundsgg/charts/issues/213)) ([a5f2b83](https://github.com/groundsgg/charts/commit/a5f2b83637fafbafcc1e65231fde8942f2dabb96))
+
 ## [0.10.0](https://github.com/groundsgg/charts/compare/grounds-service-v0.9.0...grounds-service-v0.10.0) (2026-10-22)
 
 
