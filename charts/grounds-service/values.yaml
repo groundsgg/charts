@@ -17,6 +17,9 @@ deployment:
   enabled: true
   ## @param deployment.replicaCount Number of pods to deploy
   replicaCount: 1
+  ## @param deployment.strategy Optional Kubernetes rollout strategy
+  ## Use {type: Recreate} for a single writer that must not overlap on rollout.
+  strategy: {}
   ## Spread pods across nodes.
   ##
   ## Two replicas that land on the same node are not two replicas: a drain
