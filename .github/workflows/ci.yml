@@ -8,6 +8,7 @@ on:
       - "charts/**"
       - "scripts/test-permissions-runtime.sh"
       - "scripts/test-grounds-service-probes.sh"
+      - "scripts/test-grounds-service-strategy.sh"
       - "scripts/test-static-servers.sh"
       - "scripts/test-floodgate-config.sh"
       - "scripts/test-geyser-nethernet.sh"
@@ -26,6 +27,7 @@ on:
       - "charts/**"
       - "scripts/test-permissions-runtime.sh"
       - "scripts/test-grounds-service-probes.sh"
+      - "scripts/test-grounds-service-strategy.sh"
       - "scripts/test-static-servers.sh"
       - "scripts/test-floodgate-config.sh"
       - "scripts/test-geyser-nethernet.sh"
@@ -76,6 +78,9 @@ jobs:
 
       - name: 🩺 Test grounds-service probe contract
         run: bash scripts/test-grounds-service-probes.sh
+
+      - name: Test grounds-service rollout strategy
+        run: bash scripts/test-grounds-service-strategy.sh
 
       - name: 📈 Test grounds-gamemode metrics contract
         run: bash scripts/test-gamemode-metrics.sh
