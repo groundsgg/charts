@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.20.0](https://github.com/groundsgg/charts/compare/grounds-gamemode-v0.19.0...grounds-gamemode-v0.20.0) (2026-12-24)
+
+
+### Features
+
+* **grounds-gamemode:** declare app secrets as InfisicalSecrets ([#218](https://github.com/groundsgg/charts/issues/218)) ([f2d3058](https://github.com/groundsgg/charts/commit/f2d305810b1b1b38bcf336f73797f180ec2cdcbb))
+
 ## [0.19.0](https://github.com/groundsgg/charts/compare/grounds-gamemode-v0.18.0...grounds-gamemode-v0.19.0) (2026-12-24)
 
 
