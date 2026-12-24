@@ -185,6 +185,28 @@ extraEnv: []
 extraVolumes: []
 extraVolumeMounts: []
 
+# App secrets this release reads, declared next to it: one InfisicalSecret per
+# entry, which the cluster's Infisical operator syncs from one folder into one
+# Secret in the release's namespace. The secret then lands wherever the release
+# runs, with nothing to provision per cluster. Each entry names the Secret
+# (`name`), the folder (`secretsPath`) and its keys (`data`: Secret key to a Go
+# template over the folder's keys, for example `token: "{{ .API_TOKEN.Value }}"`).
+# A key missing from the folder renders as "<no value>"; to stop instead, write
+# `{{ with .API_TOKEN.Value }}{{ . }}{{ else }}{{ fail "API_TOKEN missing" }}{{ end }}`.
+# Empty by default; it renders nothing. A cluster may restrict which connection
+# and folders it accepts. A Secret the operator created is owned by its
+# InfisicalSecret: removing the entry deletes the Secret.
+infisicalSecrets: []
+# The connection every entry uses; required once infisicalSecrets is set.
+infisical:
+  hostAPI: ""
+  projectSlug: ""
+  envSlug: ""
+  resyncInterval: 30
+  credentialsRef:
+    secretName: universal-auth-credentials
+    secretNamespace: infisical-operator
+
 resources:
   requests:
     cpu: "500m"
