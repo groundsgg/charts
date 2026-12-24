@@ -29,6 +29,10 @@
 # the single field used to do.
 engine: ""
 
+# Render the release at all. `false` renders no resources, so a per-cluster
+# overlay can switch a component off in clusters that must not run it.
+enabled: true
+
 # Enroll an Agones Minestom Fleet in moderation policy control. The cache is
 # ephemeral and writable by the image's existing non-root game process.
 moderation:
