@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.19.0](https://github.com/groundsgg/charts/compare/grounds-gamemode-v0.18.0...grounds-gamemode-v0.19.0) (2026-12-24)
+
+
+### Features
+
+* **grounds-gamemode:** switch a release off with enabled ([#216](https://github.com/groundsgg/charts/issues/216)) ([bbe846a](https://github.com/groundsgg/charts/commit/bbe846a514a0d4359bad4d22097379213d5b2201))
+
 ## [0.18.0](https://github.com/groundsgg/charts/compare/grounds-gamemode-v0.17.0...grounds-gamemode-v0.18.0) (2026-11-19)
 
 
