@@ -1,4 +1,4 @@
-{{- if and .Values.agones.enabled .Values.agones.fleet.autoscaler.enabled }}
+{{- if and .Values.enabled .Values.agones.enabled .Values.agones.fleet.autoscaler.enabled }}
 apiVersion: autoscaling.agones.dev/v1
 kind: FleetAutoscaler
 metadata:

@@ -15,6 +15,7 @@ on:
       - "scripts/test-gamemode-voice.sh"
       - "scripts/test-gamemode-moderation-cache.sh"
       - "scripts/test-gamemode-content-volumes.sh"
+      - "scripts/test-gamemode-enabled.sh"
       - "scripts/check-pr-title-scope.sh"
       - "tests/velocity/**"
       - "tests/permissions/**"
@@ -34,6 +35,7 @@ on:
       - "scripts/test-gamemode-voice.sh"
       - "scripts/test-gamemode-moderation-cache.sh"
       - "scripts/test-gamemode-content-volumes.sh"
+      - "scripts/test-gamemode-enabled.sh"
       - "scripts/check-pr-title-scope.sh"
       - "tests/velocity/**"
       - "tests/permissions/**"
@@ -93,6 +95,9 @@ jobs:
 
       - name: Test external game content volumes
         run: bash scripts/test-gamemode-content-volumes.sh
+
+      - name: Test grounds-gamemode enabled switch
+        run: bash scripts/test-gamemode-enabled.sh
 
       - name: 🔐 Test private plugin directory ownership
         run: python3 tests/velocity/private-plugin-directory.py

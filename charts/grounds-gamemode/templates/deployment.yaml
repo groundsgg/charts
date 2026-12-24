@@ -10,7 +10,7 @@
 {{- $persistenceEnabled := and (not .Values.agones.enabled) ($persistence.enabled | default false) -}}
 {{- $persistenceClaim := default (printf "%s-data" .Release.Name) ($persistence.existingClaim | default "") -}}
 {{- $needsVolumes := or $groundsTokenEnabled .Values.permissions.enabled $persistenceEnabled .Values.voice.enabled .Values.extraVolumes .Values.extraVolumeMounts -}}
-{{- if not .Values.agones.enabled }}
+{{- if and .Values.enabled (not .Values.agones.enabled) }}
 apiVersion: apps/v1
 kind: Deployment
 metadata:

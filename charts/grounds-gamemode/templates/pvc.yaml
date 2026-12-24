@@ -1,4 +1,4 @@
-{{- if and (not .Values.agones.enabled) .Values.persistence.enabled (eq (.Values.persistence.existingClaim | default "") "") }}
+{{- if and .Values.enabled (not .Values.agones.enabled) .Values.persistence.enabled (eq (.Values.persistence.existingClaim | default "") "") }}
 apiVersion: v1
 kind: PersistentVolumeClaim
 metadata:

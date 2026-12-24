@@ -8,7 +8,7 @@
 {{- $sharedTokenDirectory := and $groundsTokenEnabled .Values.permissions.enabled (eq $groundsTokenMountPath $permissionsTokenDirectory) -}}
 {{- $moderationCache := eq (include "grounds-gamemode.moderationCacheEnabled" .) "true" -}}
 {{- $enrollmentLabel := "grounds.gg/moderation-policy-backend" -}}
-{{- if .Values.agones.enabled }}
+{{- if and .Values.enabled .Values.agones.enabled }}
 apiVersion: agones.dev/v1
 kind: Fleet
 metadata:
